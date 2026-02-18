@@ -1,0 +1,3 @@
+Technique,Best Parameter,Test Accuracy,Improvement
+L2 Regularization,1e-05,82.92857142857143,0.5428571428571445
+Dropout,0.1,82.01428571428572,-0.37142857142856656

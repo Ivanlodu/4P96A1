@@ -1,0 +1,8 @@
+Configuration,Test Accuracy,Improvement
+Baseline (20% labeled),82.39 ± 0.25,0.0
++ Preprocessing,82.39 ± 0.25,0.0
++ He Initialization,82.39 ± 0.25,0.0
++ L2 Regularization,82.93,0.54
++ Dropout,82.01,-0.91
++ Semi-Supervised Learning,82.41 ± 0.01,0.4
+Full Pipeline,82.41,0.03

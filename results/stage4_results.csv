@@ -1,0 +1,3 @@
+Stage,Seed,Test Accuracy,Test Loss,Method,Epochs
+Stage 4 - Semi-Supervised,1,82.42857142857143,0.4616155050017617,Consistency Regularization,40
+Stage 4 - Semi-Supervised,123,82.4,0.4664011543447321,Consistency Regularization,40
